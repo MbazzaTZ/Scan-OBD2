@@ -1,0 +1,13 @@
+{
+  "name": "OBD2Scanner",
+  "displayName": "OBD2 Scanner",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "description": "Professional vehicle diagnostic app with Bluetooth and WiFi OBD2 support",
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": "https://github.com/yourusername/obd2app",
+  "engines": {
+    "node": ">=14"
+  }
+}
